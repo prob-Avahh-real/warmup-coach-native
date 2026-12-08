@@ -16,9 +16,9 @@
     "build:all": "npm run build && npx cap sync && echo '✅ iOS 和 Android 项目已就绪'"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.0.0",
+    "@capacitor/cli": "^9.1.1",
     "@capacitor/core": "^6.0.0",
-    "@capacitor/ios": "^6.0.0",
-    "@capacitor/android": "^6.0.0"
+    "@capacitor/ios": "^6.2.2",
+    "@capacitor/android": "^6.2.2"
   }
 }
